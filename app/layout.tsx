@@ -6,6 +6,7 @@ import './trainings.css';
 import './checkout.css';
 import './brand.css';
 import './hallmark.css';
+import './growth-home.css';
 import { PrivacyControls } from '@/components/privacy-controls';
 import { Header, Footer } from '@/components/site';
 import { SiteFrame } from '@/components/site-frame';

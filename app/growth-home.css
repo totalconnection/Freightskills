@@ -1,0 +1,1354 @@
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(/fonts/dm-sans-growth-0.woff2) format('woff2');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url(/fonts/manrope-growth-1.woff2) format('woff2');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+.growth-home p {
+  margin: 1em 0;
+}
+.growth-home ul {
+  list-style: disc;
+  padding-left: 40px;
+  margin: 1em 0;
+}
+.growth-home .gh-button {
+  box-shadow: none;
+  text-transform: none;
+}
+.growth-home {
+  --black: #142b3a;
+  --gold: #b8e3d5;
+  --ivory: #f6f4ee;
+  --muted: #afc2ca;
+}
+.growth-home * {
+  box-sizing: border-box;
+}
+.growth-home {
+  scroll-behavior: smooth;
+  scroll-padding-top: 95px;
+}
+.growth-home {
+  margin: 0;
+  background: var(--black);
+  color: var(--ivory);
+  font:
+    16px/1.65 'DM Sans',
+    Arial,
+    sans-serif;
+}
+.growth-home button,
+.growth-home a,
+.growth-home input,
+.growth-home select,
+.growth-home textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+.growth-home a {
+  color: inherit;
+  text-decoration: none;
+}
+.growth-home button {
+  font: inherit;
+  cursor: pointer;
+}
+.growth-home button:focus-visible,
+.growth-home a:focus-visible,
+.growth-home summary:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 5px;
+}
+.growth-home .gh-preview {
+  padding: 6px 5%;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  background: #203e4d;
+  color: #b8e3d5;
+  display: flex;
+  justify-content: space-between;
+}
+.growth-home .gh-preview span {
+  letter-spacing: 0;
+}
+.growth-home header {
+  height: 92px;
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  padding: 0 5%;
+  border-bottom: 1px solid #ffffff20;
+}
+.growth-home header img {
+  display: block;
+}
+.growth-home nav {
+  display: flex;
+  gap: 28px;
+  margin-left: auto;
+  font-size: 14px;
+}
+.growth-home .gh-login {
+  font-size: 14px;
+  border-left: 1px solid #ffffff40;
+  padding-left: 30px;
+}
+.growth-home .gh-menu {
+  display: none;
+}
+.growth-home .gh-hero {
+  display: grid;
+  grid-template-columns: 1.12fr 1fr;
+  max-width: 1440px;
+  margin: auto;
+  min-height: 740px;
+  padding: 72px 5% 0;
+  gap: 40px;
+}
+.growth-home .gh-eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.17em;
+  font-weight: 700;
+  color: var(--gold);
+  margin: 0 0 25px;
+}
+.growth-home h1,
+.growth-home h2,
+.growth-home h3 {
+  font-family: Manrope, Arial, sans-serif;
+  line-height: 1.07;
+  letter-spacing: -0.055em;
+  margin: 0;
+  font-weight: 600;
+}
+.growth-home h1 {
+  font-size: clamp(50px, 5.4vw, 82px);
+}
+.growth-home em {
+  font-style: normal;
+  color: var(--gold);
+}
+.growth-home .gh-intro {
+  font-size: 21px;
+  line-height: 1.5;
+  max-width: 510px;
+  margin: 27px 0 12px;
+}
+.growth-home .gh-sub {
+  max-width: 490px;
+  color: #bacbd1;
+}
+.growth-home .gh-actions {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  margin: 32px 0 60px;
+}
+.growth-home .gh-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 23px;
+  border: 1px solid transparent;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 3px;
+  line-height: 1.4;
+  transition: 0.2s;
+}
+.growth-home .gh-gold {
+  background: var(--gold);
+  color: var(--black);
+}
+.growth-home .gh-gold:hover {
+  background: #d0f0e5;
+}
+.growth-home .gh-textlink {
+  border-bottom: 1px solid #79b6b8;
+  padding-bottom: 5px;
+  font-size: 14px;
+}
+.growth-home .gh-hero-image {
+  position: relative;
+  align-self: stretch;
+  overflow: hidden;
+  background: #203e4d;
+  border-radius: 0;
+}
+.growth-home .gh-hero-image > img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  object-fit: cover;
+  object-position: center 20%;
+  filter: none;
+}
+.growth-home .gh-hero-image:after {
+  content: '';
+  position: absolute;
+  inset: 35% 0 0;
+  background: none;
+}
+.growth-home .gh-portrait-caption {
+  position: absolute;
+  bottom: 36px;
+  left: 35px;
+  z-index: 1;
+}
+.growth-home .gh-portrait-caption span,
+.growth-home .gh-image-tag {
+  font-size: 12px;
+  letter-spacing: 0.09em;
+}
+.growth-home .gh-portrait-caption strong {
+  display: block;
+  font-size: 31px;
+  margin-top: 8px;
+}
+.growth-home .gh-portrait-caption p {
+  margin: 0;
+  color: #ddd;
+}
+.growth-home .gh-image-tag {
+  position: absolute;
+  right: 20px;
+  top: 30px;
+  background: #142b3adf;
+  padding: 17px;
+  line-height: 1.6;
+}
+.growth-home .gh-audience {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 26px 8%;
+  border-bottom: 1px solid #444;
+  gap: 20px;
+}
+.growth-home .gh-audience span {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: #afc2ca;
+}
+.growth-home .gh-audience p {
+  font-size: 17px;
+  margin: 0;
+}
+.growth-home .gh-light {
+  background: var(--ivory);
+  color: var(--black);
+}
+.growth-home section:not(.gh-hero) {
+  padding: 100px 8%;
+}
+.growth-home .gh-light .gh-eyebrow {
+  color: #076674;
+}
+.growth-home h2 {
+  font-size: clamp(38px, 4vw, 60px);
+}
+.growth-home h2 span {
+  color: #52646b;
+}
+.growth-home .gh-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10%;
+  margin-top: 25px;
+}
+.growth-home .gh-large {
+  font-size: 22px;
+  line-height: 1.55;
+  margin-top: 0;
+}
+.growth-home .gh-split p:not(.gh-large) {
+  color: #52646b;
+}
+.growth-home .gh-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+  margin-top: 70px;
+  border-top: 1px solid #d7dfdc;
+  padding-top: 35px;
+}
+.growth-home .gh-pillars span {
+  font-size: 12px;
+  letter-spacing: 0.13em;
+  color: #076674;
+}
+.growth-home .gh-pillars h3 {
+  font-size: 26px;
+  line-height: 1.25;
+  margin: 18px 0;
+}
+.growth-home .gh-pillars p {
+  color: #52646b;
+  margin-bottom: 0;
+}
+.growth-home .gh-section-head {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 45px;
+  margin-bottom: 45px;
+}
+.growth-home .gh-section-head > p {
+  max-width: 330px;
+  color: #afc2ca;
+}
+.growth-home .gh-offers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+.growth-home .gh-offer {
+  padding: 35px 27px;
+  border: 1px solid #415763;
+  display: flex;
+  flex-direction: column;
+  background: #193342;
+}
+.growth-home .gh-offer.gh-featured {
+  border-top: 4px solid var(--gold);
+  padding-top: 32px;
+  background: #203e4d;
+}
+.growth-home .gh-offer h3 {
+  font-size: 34px;
+}
+.growth-home .gh-offer > p:not(.gh-eyebrow) {
+  color: #c5d7df;
+  min-height: 110px;
+}
+.growth-home .gh-offer ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 30px;
+  font-size: 14px;
+}
+.growth-home .gh-offer li {
+  padding: 12px 0;
+  border-top: 1px solid #ffffff15;
+}
+.growth-home .gh-offer li:before {
+  content: '✓';
+  color: var(--gold);
+  margin-right: 9px;
+}
+.growth-home .gh-outline {
+  border-color: #789da7;
+  background: transparent;
+  color: var(--ivory);
+}
+.growth-home .gh-offer .gh-button {
+  margin-top: auto;
+}
+.growth-home .gh-fit {
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-align: center;
+  color: #a8c7cd;
+  margin-top: 20px;
+}
+.growth-home .gh-connected {
+  font-size: 15px;
+  text-align: center;
+  margin: 35px 0 0;
+  color: #bacbd1;
+}
+.growth-home .gh-connected strong {
+  font-weight: 500;
+  color: #eee;
+}
+.growth-home .gh-light .gh-section-head > p {
+  color: #52646b;
+}
+.growth-home .gh-workflow {
+  border: 1px solid #d7dfdc;
+}
+.growth-home .gh-tabs {
+  display: flex;
+  border-bottom: 1px solid #d7dfdc;
+}
+.growth-home .gh-tabs button {
+  flex: 1;
+  border: 0;
+  background: transparent;
+  padding: 20px;
+  color: #52646b;
+}
+.growth-home .gh-tabs button[aria-selected='true'] {
+  background: #142b3a;
+  color: #f6f4ee;
+}
+.growth-home .gh-workflow-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  padding: 45px;
+}
+.growth-home .gh-workflow-body h3 {
+  font-size: 32px;
+}
+.growth-home .gh-workflow-body p {
+  color: #52646b;
+}
+.growth-home .gh-flow-steps {
+  background: #fff;
+  padding: 12px 25px;
+  border: 1px solid #d7dfdc;
+}
+.growth-home .gh-flow-steps div {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 0;
+  border-bottom: 1px solid #d7dfdc;
+}
+.growth-home .gh-flow-steps div:last-child {
+  border: 0;
+}
+.growth-home .gh-flow-steps b {
+  font-size: 12px;
+  color: #076674;
+  width: 75px;
+  flex-shrink: 0;
+  letter-spacing: 0.05em;
+}
+.growth-home .gh-flow-steps span {
+  font-size: 15px;
+}
+.growth-home .gh-work-section {
+  padding-bottom: 60px !important;
+}
+.growth-home .gh-training {
+  padding-top: 50px !important;
+}
+.growth-home .gh-darklink {
+  color: #076674;
+  border-bottom: 1px solid #076674;
+  white-space: nowrap;
+}
+.growth-home .gh-courses {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.growth-home .gh-course-art {
+  height: 260px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #142b3a;
+  color: #f6f4ee;
+  position: relative;
+  overflow: hidden;
+}
+.growth-home .gh-course-art:after {
+  content: '';
+  position: absolute;
+  border: 1px solid #b8e3d555;
+  width: 180px;
+  height: 260px;
+  transform: rotate(30deg);
+  right: -100px;
+  top: 5px;
+}
+.growth-home .gh-course-art span,
+.growth-home .gh-course-art small {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+.growth-home .gh-course-art strong {
+  font:
+    600 36px/1.05 Manrope,
+    Arial;
+  letter-spacing: -0.04em;
+}
+.growth-home .gh-quote {
+  background: #b8e3d5;
+  color: #142b3a;
+}
+.growth-home .gh-drayage {
+  background: #087f8c;
+}
+.growth-home .gh-courses a > p {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: #076674;
+  margin-top: 24px;
+}
+.growth-home .gh-courses h3 {
+  font-size: 24px;
+  margin-bottom: 14px;
+}
+.growth-home .gh-courses a > span {
+  color: #52646b;
+}
+.growth-home .gh-about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+  align-items: center;
+}
+.growth-home .gh-terminal img {
+  width: 100%;
+  height: 490px;
+  object-fit: cover;
+  filter: none;
+}
+.growth-home .gh-about .gh-large {
+  margin-top: 30px;
+}
+.growth-home .gh-about p:not(.gh-large):not(.gh-eyebrow) {
+  color: #bacbd1;
+}
+.growth-home .gh-faq h2 {
+  margin-bottom: 35px;
+}
+.growth-home .gh-faq details {
+  padding: 23px 0;
+  border-bottom: 1px solid #d7dfdc;
+  max-width: 900px;
+}
+.growth-home .gh-faq summary {
+  font-size: 20px;
+  cursor: pointer;
+}
+.growth-home .gh-faq details p {
+  color: #52646b;
+  max-width: 760px;
+}
+.growth-home .gh-closing {
+  text-align: center;
+  background: #142b3a;
+}
+.growth-home .gh-closing h2 {
+  font-size: clamp(44px, 5vw, 72px);
+}
+.growth-home .gh-closing .gh-button {
+  margin: 35px auto 20px;
+}
+.growth-home .gh-closing > a {
+  display: block;
+  font-size: 14px;
+  color: #ccc;
+}
+.growth-home footer {
+  padding: 45px 8%;
+  border-top: 1px solid #444;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.growth-home footer p {
+  margin: 0;
+  text-align: right;
+  font-size: 14px;
+  color: #aaa;
+}
+.growth-home footer div {
+  display: flex;
+  gap: 22px;
+  font-size: 13px;
+}
+.growth-home footer small {
+  font-size: 11px;
+  color: #999;
+  max-width: 540px;
+  text-align: right;
+}
+.growth-home dialog {
+  border: 1px solid #b8e3d5;
+  background: #f6f4ee;
+  color: #142b3a;
+  padding: 45px;
+  max-width: 560px;
+  width: calc(100% - 30px);
+}
+.growth-home dialog::backdrop {
+  background: #000b;
+}
+.growth-home dialog h2 {
+  font-size: 40px;
+}
+.growth-home dialog .gh-eyebrow {
+  color: #076674;
+}
+.growth-home .gh-close {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  border: 0;
+  background: none;
+  font-size: 30px;
+}
+.growth-home label {
+  display: block;
+  font-size: 14px;
+  margin: 18px 0 8px;
+}
+.growth-home select,
+.growth-home textarea {
+  width: 100%;
+  padding: 12px;
+  font: inherit;
+  border: 1px solid #aaa;
+  background: #fff;
+  border-radius: 0;
+}
+.growth-home select {
+  appearance: none;
+  background-image: none;
+  padding-right: 32px;
+}
+.growth-home dialog .gh-button {
+  margin-top: 20px;
+}
+.growth-home dialog small {
+  display: block;
+  color: #52646b;
+  font-size: 12px;
+}
+.growth-home #preview-result {
+  font-size: 14px;
+}
+@media (max-width: 900px) {
+  .growth-home nav {
+    gap: 15px;
+  }
+  .growth-home header {
+    gap: 20px;
+  }
+  .growth-home header img {
+    width: 155px;
+  }
+  .growth-home .gh-login {
+    padding-left: 15px;
+  }
+  .growth-home .gh-hero {
+    min-height: 650px;
+    padding-top: 50px;
+    gap: 20px;
+  }
+  .growth-home .gh-actions {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+  .growth-home .gh-offer {
+    padding: 25px 18px;
+  }
+  .growth-home .gh-offer h3 {
+    font-size: 29px;
+  }
+  .growth-home .gh-offer > p:not(.gh-eyebrow) {
+    min-height: 150px;
+  }
+  .growth-home .gh-workflow-body {
+    gap: 25px;
+    padding: 28px;
+  }
+  .growth-home .gh-course-art {
+    height: 230px;
+    padding: 20px;
+  }
+  .growth-home .gh-course-art strong {
+    font-size: 30px;
+  }
+}
+@media (max-width: 680px) {
+  .growth-home header {
+    height: 78px;
+    justify-content: space-between;
+    position: relative;
+  }
+  .growth-home .gh-login {
+    margin-left: auto;
+    border: 0;
+    padding: 0;
+  }
+  .growth-home .gh-menu {
+    display: block;
+    background: transparent;
+    color: #fff;
+    border: 1px solid #777;
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+  .growth-home nav {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 78px;
+    background: #203e4d;
+    z-index: 4;
+    padding: 25px;
+    flex-direction: column;
+  }
+  .growth-home nav.gh-open {
+    display: flex;
+  }
+  .growth-home .gh-preview {
+    font-size: 10px;
+  }
+  .growth-home .gh-preview span {
+    font-size: 10px;
+  }
+  .growth-home .gh-hero {
+    grid-template-columns: 1fr;
+    padding: 45px 6% 0;
+    gap: 0;
+  }
+  .growth-home .gh-eyebrow {
+    font-size: 10px;
+  }
+  .growth-home h1 {
+    font-size: 52px;
+  }
+  .growth-home .gh-intro {
+    font-size: 20px;
+  }
+  .growth-home .gh-hero-image {
+    height: 430px;
+    border-radius: 0;
+  }
+  .growth-home .gh-hero-image > img {
+    object-position: center 25%;
+  }
+  .growth-home .gh-image-tag {
+    font-size: 10px;
+  }
+  .growth-home .gh-audience {
+    flex-wrap: wrap;
+    padding: 25px 6%;
+    gap: 10px;
+  }
+  .growth-home .gh-audience span {
+    width: 100%;
+  }
+  .growth-home .gh-audience p {
+    font-size: 14px;
+  }
+  .growth-home section:not(.gh-hero) {
+    padding: 65px 6%;
+  }
+  .growth-home .gh-split,
+  .growth-home .gh-pillars,
+  .growth-home .gh-offers,
+  .growth-home .gh-workflow-body,
+  .growth-home .gh-courses,
+  .growth-home .gh-about {
+    grid-template-columns: 1fr;
+  }
+  .growth-home .gh-split {
+    gap: 25px;
+  }
+  .growth-home .gh-large {
+    font-size: 20px;
+  }
+  .growth-home .gh-pillars {
+    gap: 25px;
+    margin-top: 35px;
+  }
+  .growth-home .gh-pillars article {
+    padding-bottom: 15px;
+  }
+  .growth-home .gh-section-head {
+    display: block;
+  }
+  .growth-home .gh-section-head > p {
+    margin-top: 25px;
+  }
+  .growth-home .gh-offer > p:not(.gh-eyebrow) {
+    min-height: 0;
+  }
+  .growth-home .gh-offer {
+    padding: 30px;
+  }
+  .growth-home .gh-offer h3 {
+    font-size: 34px;
+  }
+  .growth-home .gh-offers {
+    gap: 20px;
+  }
+  .growth-home .gh-connected strong {
+    display: block;
+  }
+  .growth-home .gh-tabs button {
+    padding: 17px 9px;
+    font-size: 13px;
+  }
+  .growth-home .gh-workflow-body {
+    gap: 15px;
+    padding: 25px;
+  }
+  .growth-home .gh-flow-steps {
+    padding: 8px 16px;
+  }
+  .growth-home .gh-courses {
+    gap: 35px;
+  }
+  .growth-home .gh-course-art {
+    height: 270px;
+  }
+  .growth-home .gh-course-art strong {
+    font-size: 40px;
+  }
+  .growth-home .gh-darklink {
+    display: inline-block;
+    margin-top: 25px;
+  }
+  .growth-home .gh-terminal img {
+    height: 320px;
+  }
+  .growth-home .gh-about {
+    gap: 35px;
+  }
+  .growth-home .gh-faq summary {
+    font-size: 18px;
+  }
+  .growth-home .gh-closing h2 {
+    font-size: 45px;
+  }
+  .growth-home footer {
+    grid-template-columns: 1fr;
+  }
+  .growth-home footer p,
+  .growth-home footer small {
+    text-align: left;
+  }
+  .growth-home dialog {
+    padding: 35px 25px;
+  }
+  .growth-home .gh-actions {
+    margin-bottom: 40px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .growth-home {
+    scroll-behavior: auto;
+  }
+  .growth-home * {
+    transition: none !important;
+  }
+}
+.growth-home .gh-gold {
+  background: #087f8c;
+  color: #fff;
+}
+.growth-home .gh-gold:hover {
+  background: #076674;
+}
+.growth-home .gh-quote {
+  background: #087f8c;
+  color: #fff;
+}
+.growth-home .gh-hero-image {
+  background: #203e4d;
+}
+.growth-home dialog .gh-gold {
+  color: #fff;
+}
+/* Sharp blue direction: flat surfaces, clear contrast, square geometry. */
+.growth-home {
+  --ivory: #fff;
+  --muted: #52646b;
+}
+.growth-home h1,
+.growth-home h2,
+.growth-home h3 {
+  font-weight: 700;
+  letter-spacing: -0.045em;
+}
+.growth-home h1 {
+  font-size: clamp(48px, 5.1vw, 76px);
+}
+.growth-home h2 span {
+  color: #52646b;
+}
+.growth-home .gh-light {
+  background: #fff;
+}
+.growth-home .gh-preview {
+  background: #087f8c;
+  color: #fff;
+}
+.growth-home .gh-eyebrow {
+  font-size: 14px;
+  letter-spacing: 0.12em;
+}
+.growth-home .gh-button {
+  border-radius: 0;
+  min-height: 52px;
+  font-size: 15px;
+}
+.growth-home .gh-hero {
+  gap: 56px;
+  padding-bottom: 54px;
+  min-height: 700px;
+}
+.growth-home .gh-hero-image {
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-self: start;
+  margin-top: 18px;
+  overflow: hidden;
+  border: 1px solid #415763;
+}
+.growth-home .gh-hero-image > img {
+  position: relative;
+  width: 100%;
+  height: 440px;
+  object-fit: contain;
+  object-position: center bottom;
+  background: #fff;
+  filter: grayscale(1);
+}
+.growth-home .gh-hero-image:after {
+  display: none;
+}
+.growth-home .gh-portrait-caption {
+  position: static;
+  background: #087f8c;
+  padding: 22px 28px;
+  color: #fff;
+}
+.growth-home .gh-portrait-caption strong {
+  font-size: 27px;
+}
+.growth-home .gh-portrait-caption span {
+  font-size: 13px;
+}
+.growth-home .gh-portrait-caption p {
+  color: #fff;
+  font-size: 14px;
+}
+.growth-home .gh-image-tag {
+  display: none;
+}
+.growth-home .gh-audience {
+  background: #203e4d;
+  border: 0;
+}
+.growth-home .gh-audience span {
+  font-size: 13px;
+  color: #d4e1e5;
+}
+.growth-home .gh-audience p {
+  font-weight: 600;
+}
+.growth-home .gh-offer {
+  background: #142b3a;
+  border: 1px solid #607d8b;
+  padding: 34px 28px;
+}
+.growth-home .gh-offer.gh-featured {
+  background: #fff;
+  color: #142b3a;
+  border: 1px solid #fff;
+  border-top: 5px solid #087f8c;
+  padding-top: 30px;
+}
+.growth-home .gh-offer.gh-featured .gh-eyebrow {
+  color: #076674;
+}
+.growth-home .gh-offer.gh-featured > p:not(.gh-eyebrow) {
+  color: #52646b;
+}
+.growth-home .gh-offer.gh-featured li {
+  border-color: #d7dfdc;
+}
+.growth-home .gh-offer.gh-featured li:before {
+  color: #087f8c;
+}
+.growth-home .gh-offer.gh-featured .gh-fit {
+  color: #52646b;
+}
+.growth-home .gh-offer h3 {
+  font-size: 35px;
+}
+.growth-home .gh-fit {
+  font-size: 12px;
+}
+.growth-home .gh-pillars span {
+  font-size: 14px;
+}
+.growth-home .gh-pillars h3 {
+  font-weight: 700;
+}
+.growth-home .gh-course-art {
+  border: 1px solid #d7dfdc;
+}
+.growth-home .gh-course-art:after {
+  display: none;
+}
+.growth-home .gh-course-art span,
+.growth-home .gh-course-art small {
+  font-size: 12px;
+}
+.growth-home .gh-courses a > p {
+  font-size: 13px;
+}
+.growth-home .gh-course-art strong {
+  font-weight: 800;
+}
+.growth-home .gh-workflow {
+  border-color: #9db2bb;
+}
+.growth-home .gh-flow-steps {
+  background: #f3f7f8;
+}
+.growth-home .gh-flow-steps b {
+  font-size: 13px;
+}
+.growth-home .gh-terminal img {
+  filter: none;
+}
+.growth-home .gh-about {
+  border-top: 1px solid #415763;
+}
+.growth-home .gh-faq {
+  background: #f3f7f8;
+}
+.growth-home .gh-closing {
+  background: #087f8c;
+}
+.growth-home .gh-closing .gh-eyebrow,
+.growth-home .gh-closing em {
+  color: #fff;
+}
+.growth-home .gh-closing .gh-gold {
+  background: #fff;
+  color: #142b3a;
+}
+.growth-home .gh-closing > a {
+  color: #fff;
+}
+.growth-home .gh-closing h2 {
+  font-weight: 700;
+}
+.growth-home dialog {
+  background: #fff;
+  border: 2px solid #142b3a;
+}
+.growth-home select {
+  appearance: auto;
+  padding-right: 12px;
+}
+.growth-home footer small {
+  font-size: 13px;
+}
+.growth-home .gh-connected {
+  font-size: 16px;
+}
+@media (max-width: 900px) {
+  .growth-home .gh-hero {
+    gap: 28px;
+  }
+  .growth-home .gh-hero-image > img {
+    height: 390px;
+  }
+  .growth-home .gh-eyebrow {
+    font-size: 12px;
+  }
+}
+@media (max-width: 680px) {
+  .growth-home .gh-hero {
+    padding-bottom: 35px;
+    gap: 0;
+  }
+  .growth-home .gh-hero-image {
+    height: auto;
+    width: 100%;
+    margin-top: 0;
+  }
+  .growth-home .gh-hero-image > img {
+    height: 370px;
+  }
+  .growth-home .gh-portrait-caption {
+    padding: 20px 24px;
+  }
+  .growth-home h1 {
+    font-size: 48px;
+  }
+  .growth-home .gh-offer {
+    padding: 30px;
+  }
+  .growth-home .gh-eyebrow {
+    font-size: 12px;
+  }
+  .growth-home .gh-course-art span,
+  .growth-home .gh-course-art small {
+    font-size: 11px;
+  }
+}
+
+.growth-home .gh-automation-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.growth-home .gh-automation-card {
+  border: 1px solid #bdcdd3;
+  border-top: 4px solid #087f8c;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+}
+.growth-home .gh-automation-card .gh-eyebrow {
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+.growth-home .gh-automation-card h3 {
+  font-size: 29px;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+}
+.growth-home .gh-automation-card > p {
+  color: #52646b;
+}
+.growth-home .gh-automation-card .gh-automation-lead {
+  font-size: 19px;
+  color: #142b3a;
+  line-height: 1.5;
+  margin-bottom: 0;
+  font-weight: 600;
+}
+.growth-home .gh-example-box {
+  background: #f1f6f8;
+  padding: 20px;
+  margin-top: auto;
+  border-left: 3px solid #087f8c;
+}
+.growth-home .gh-example-box strong {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: #076674;
+}
+.growth-home .gh-example-box p {
+  font-size: 15px;
+  line-height: 1.65;
+  margin: 10px 0 0;
+  color: #334d5b;
+}
+.growth-home .gh-automation-card details {
+  padding-top: 20px;
+}
+.growth-home .gh-automation-card summary {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: #076674;
+}
+.growth-home .gh-automation-card details p {
+  font-size: 15px;
+  color: #52646b;
+}
+.growth-home .gh-build-note {
+  border-top: 1px solid #bdcdd3;
+  margin-top: 32px;
+  padding-top: 25px;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 35px;
+}
+.growth-home .gh-build-note strong {
+  font-size: 22px;
+  line-height: 1.4;
+}
+.growth-home .gh-build-note p {
+  margin: 0;
+  color: #52646b;
+  font-size: 15px;
+}
+.growth-home .gh-implementation-section {
+  background: #142b3a;
+}
+.growth-home .gh-install-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px;
+  margin-top: 55px;
+}
+.growth-home .gh-install-steps article {
+  border-top: 2px solid #087f8c;
+  padding-top: 22px;
+}
+.growth-home .gh-install-steps span {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  color: #b8e3d5;
+}
+.growth-home .gh-install-steps h3 {
+  font-size: 25px;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  margin-top: 16px;
+}
+.growth-home .gh-install-steps p {
+  color: #c5d7df;
+  font-size: 16px;
+}
+.growth-home .gh-people-panel {
+  background: #fff;
+  color: #142b3a;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 55px;
+  margin-top: 55px;
+}
+.growth-home .gh-people-panel .gh-eyebrow {
+  color: #076674;
+  font-size: 13px;
+}
+.growth-home .gh-people-panel h3 {
+  font-size: 30px;
+  line-height: 1.25;
+}
+.growth-home .gh-people-panel p {
+  color: #52646b;
+}
+.growth-home .gh-people-panel ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.growth-home .gh-people-panel li {
+  border-bottom: 1px solid #d7dfdc;
+  padding: 16px 0;
+  color: #52646b;
+}
+.growth-home .gh-people-panel li:first-child {
+  padding-top: 0;
+}
+.growth-home .gh-people-panel li:last-child {
+  border: 0;
+}
+.growth-home .gh-people-panel li strong {
+  display: block;
+  color: #142b3a;
+}
+.growth-home .gh-install-cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-top: 35px;
+}
+.growth-home .gh-install-cta p {
+  font-size: 18px;
+  color: #c5d7df;
+}
+.growth-home .gh-install-cta strong {
+  color: #fff;
+  font-weight: 500;
+}
+@media (max-width: 1000px) {
+  .growth-home .gh-automation-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .growth-home .gh-install-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .growth-home .gh-people-panel {
+    gap: 30px;
+    padding: 30px;
+  }
+}
+@media (max-width: 680px) {
+  .growth-home .gh-automation-grid,
+  .growth-home .gh-install-steps,
+  .growth-home .gh-people-panel,
+  .growth-home .gh-build-note {
+    grid-template-columns: 1fr;
+  }
+  .growth-home .gh-automation-card {
+    padding: 25px;
+  }
+  .growth-home .gh-automation-card h3 {
+    font-size: 29px;
+  }
+  .growth-home .gh-build-note {
+    gap: 15px;
+  }
+  .growth-home .gh-install-steps {
+    gap: 20px;
+    margin-top: 35px;
+  }
+  .growth-home .gh-people-panel {
+    padding: 26px;
+    gap: 20px;
+    margin-top: 35px;
+  }
+  .growth-home .gh-people-panel h3 {
+    font-size: 27px;
+  }
+  .growth-home .gh-install-cta {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .growth-home .gh-install-cta .gh-button {
+    width: 100%;
+  }
+}
+
+.growth-home .cookie-settings-link {
+  font: inherit;
+}
+/* Isolate the approved design from the existing course and checkout styles. */
+.growth-home p {
+  color: inherit;
+}
+.growth-home .gh-sub {
+  color: #bacbd1;
+}
+.growth-home .gh-closing > .gh-button {
+  display: inline-flex;
+  width: auto;
+  font-size: 15px;
+}
+.growth-home header > a:first-child {
+  flex-shrink: 0;
+}
+.growth-home .gh-login {
+  white-space: nowrap;
+}
+@media (max-width: 400px) {
+  .growth-home header {
+    gap: 12px;
+    padding-inline: 4%;
+  }
+  .growth-home header img {
+    width: 130px;
+  }
+  .growth-home .gh-login {
+    font-size: 12px;
+  }
+  .growth-home h1 {
+    font-size: clamp(38px, 12vw, 48px);
+  }
+}
