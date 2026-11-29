@@ -1,6 +1,7 @@
 'use client';
 import { useState } from 'react';
 import { CookieSettingsButton } from './privacy-controls';
+import { HomeTraining } from './home-training';
 export function GrowthHome() {
   const [menuOpen, setMenuOpen] = useState(false);
   return (
@@ -570,78 +571,7 @@ export function GrowthHome() {
             </a>
           </div>
         </section>
-        <section className="gh-training gh-light" id="learn">
-          <div className="gh-section-head">
-            <div>
-              <p className="gh-eyebrow">BUILD YOUR KNOWLEDGE</p>
-              <h2>
-                Pick the skill.
-                <br />
-                <span>Put it to work.</span>
-              </h2>
-            </div>
-            <a
-              className="gh-darklink"
-              href="/trainings"
-              onClick={() => setMenuOpen(false)}
-            >
-              View current training
-            </a>
-          </div>
-          <div className="gh-courses">
-            <a href="/academy" onClick={() => setMenuOpen(false)}>
-              <div className="gh-course-art gh-academy">
-                <span>FREIGHTSKILLS</span>
-                <strong>
-                  THE
-                  <br />
-                  ACADEMY
-                </strong>
-                <small>THE CONNECTED LEARNING PATH</small>
-              </div>
-              <p>COMPREHENSIVE TRAINING</p>
-              <h3>Freightskills Academy</h3>
-              <span>
-                Build your foundation in sales, freight operations, and business
-                growth.
-              </span>
-            </a>
-            <a href="/quote-mastery" onClick={() => setMenuOpen(false)}>
-              <div className="gh-course-art gh-quote">
-                <span>FREIGHTSKILLS WORKSHOPS</span>
-                <strong>
-                  KNOW
-                  <br />
-                  YOUR QUOTE.
-                </strong>
-                <small>FROM SHIPMENT DETAILS TO CUSTOMER PRICE</small>
-              </div>
-              <p>FOCUSED WORKSHOP</p>
-              <h3>Quote Workshop</h3>
-              <span>
-                Understand the shipment, compare costs, and work through your
-                quote.
-              </span>
-            </a>
-            <a href="/drayage-mastery" onClick={() => setMenuOpen(false)}>
-              <div className="gh-course-art gh-drayage">
-                <span>FREIGHTSKILLS WORKSHOPS</span>
-                <strong>
-                  KNOW
-                  <br />
-                  THE MOVE.
-                </strong>
-                <small>THE DRAYAGE WORKSHOP</small>
-              </div>
-              <p>FOCUSED WORKSHOP</p>
-              <h3>Drayage Workshop</h3>
-              <span>
-                Get familiar with container moves, drayage costs, and the
-                operational handoffs.
-              </span>
-            </a>
-          </div>
-        </section>
+        <HomeTraining />
         <section className="gh-about" id="about">
           <div className="gh-terminal">
             <img

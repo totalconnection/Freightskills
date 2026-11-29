@@ -134,7 +134,7 @@ export default function WorkshopSales({ workshop: w }: { workshop: Workshop }) {
                   {money(product.unitAmount)} one-time purchase, lifetime access*{' '}
                   <Link href="/purchase-terms">View terms</Link>
                 </p>
-                <p>Enrollment checkout is in preview. Payments are not open yet.</p>
+                <p>Secure checkout through Whop. Applicable taxes are shown at checkout.</p>
                 <p><a href={memberUrl}>Already enrolled? Open workshop</a></p>
               </div>
             </div>
