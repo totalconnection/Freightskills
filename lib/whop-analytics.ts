@@ -27,15 +27,12 @@ export function trackWhopPage() {
   return;
  }
  if(!window.whop) {
-  const pixel: Pixel = {
-   q:[], t:Date.now(), s:[], o:'https://t.whop.tw', c:options,
-   track(...args) {pixel.q.push([Date.now(),...args]);},
-   setScope(...accounts) {pixel.s=accounts;pixel.q.push([Date.now(),'setScope',...accounts]);}
-  };
-  window.whop=pixel;
+  const source=document.getElementById('fs-whop-setup')?.textContent;
+  if(!source)return;
   const script=document.createElement('script');
-  script.id='fs-whop-pixel';script.async=true;script.src=pixel.o+'/s.js';
+  script.id='fs-whop-pixel';script.textContent=source;
   document.head.appendChild(script);
+  return;
  }
  window.whop.config?.(options);
  window.whop.setScope(account);

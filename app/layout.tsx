@@ -1,3 +1,4 @@
+import { whopPixelSnippet } from '@/lib/whop-pixel-config';
 import type { Metadata } from 'next';
 import './brand-tokens.css';
 import './globals.css';
@@ -28,6 +29,7 @@ export default function Layout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
+      <head><script id="fs-whop-setup" type="text/plain" data-consent="analytics" dangerouslySetInnerHTML={{__html:whopPixelSnippet}} /></head>
       <body>
         <a className="skip-link" href="#main">
           Skip to content
